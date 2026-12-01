@@ -1,92 +1,134 @@
-    <section id="projects">
-
-        <h2>My Projects</h2>
-
-
-        <!-- PROJECT 1 -->
-
-        <article>
-
-            <h3>1. AI Gym Trainer</h3>
-
-            <p>
-                An AI-powered fitness application that helps
-                users create workout and diet plans according
-                to their fitness goals.
-            </p>
-
-            <p>
-                <strong>Technologies:</strong>
-                Python, AI, Machine Learning,
-                Computer Vision, Streamlit
-            </p>
-
-            <p>
-                <a href="#">
-                    View Project
-                </a>
-            </p>
-
-        </article>
-
-
-        <br>
-
-
-        <!-- PROJECT 2 -->
-
-        <article>
-
-            <h3>2. UNO Challenges Game</h3>
-
-            <p>
-                A Unity-based UNO-inspired game containing
-                interactive gameplay and different challenges.
-            </p>
-
-            <p>
-                <strong>Technologies:</strong>
-                Unity, C#
-            </p>
-
-            <p>
-                <a href="#">
-                    View Project
-                </a>
-            </p>
-
-        </article>
-
-
-        <br>
-
-
-        <!-- PROJECT 3 -->
-
-        <article>
-
-            <h3>3. Personal Portfolio</h3>
-
-            <p>
-                A personal portfolio website created using
-                HTML to showcase my skills, projects and
-                achievements.
-            </p>
-
-            <p>
-                <strong>Technologies:</strong>
-                HTML
-            </p>
-
-            <p>
-                <a href="#">
-                    View Project
-                </a>
-            </p>
-
-        </article>
-
-
-        <hr>
-
-    </section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Software Engineering, AI Engineering, and analytics projects by Pravind Kumar.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Projects | Pravind Kumar</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="subpage-header">
+    <nav class="container subpage-header-inner" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Pravind Kumar home">PK<span>.</span></a>
+      <div class="subpage-navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="project.html" aria-current="page">Projects</a>
+        <a href="academic.html">Academics</a>
+        <a href="contact.html">Contact</a>
+        <a class="button button-small" href="index.html#resume">Resume</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main class="container subpage-main" id="main-content">
+    <div class="subpage-title">
+      <p class="eyebrow">Projects</p>
+      <h1>Software first.<br><span>AI next.</span></h1>
+      <p>Project descriptions and technologies are based on the linked public repositories. Software Engineering work is listed first; analytics projects follow as additional work.</p>
+    </div>
+    <div class="subpage-content">
+      <section aria-labelledby="software-projects">
+        <div class="project-group-heading"><p class="eyebrow">Primary focus</p><h2 id="software-projects">Software Engineering</h2></div>
+        <div class="subpage-project-grid">
+          <article class="subpage-project">
+            <div class="project-meta"><span>Software Engineering</span></div>
+            <h3>CampusLoop</h3>
+            <p>A student marketplace prototype with a PHP/MySQL application, catalogue search, seller listings, wishlists, and product messaging. Checkout and payment flows are not implemented.</p>
+            <div class="badge-row"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/CampusLoop" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>Software Engineering</span></div>
+            <h3>Afficionado Intelligence</h3>
+            <p>A modular retail analytics platform. Its current phase includes an executive overview, product rankings, and dataset profiling.</p>
+            <div class="badge-row"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>Python</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/Afficionado-Intelligence" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://afficionado-intelligence.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>Software Engineering</span></div>
+            <h3>Parcel-AI</h3>
+            <p>A full-stack shipment-data application for dataset uploads, validation, analytics, model training, and shipment predictions.</p>
+            <div class="badge-row"><span>React</span><span>Vite</span><span>FastAPI</span><span>SQLite</span><span>scikit-learn</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/Parcel-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://parcel-ai-sandy.vercel.app" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>Software Engineering</span></div>
+            <h3>LEETCODE-SOLUTIONS</h3>
+            <p>A public collection of C++ solutions reflecting ongoing practice with data structures, algorithms, and problem solving.</p>
+            <div class="badge-row"><span>C++</span><span>Data Structures</span><span>Algorithms</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/LEETCODE-SOLUTIONS" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="ai-projects">
+        <div class="project-group-heading"><p class="eyebrow">Secondary interest</p><h2 id="ai-projects">AI Engineering</h2></div>
+        <div class="subpage-project-grid">
+          <article class="subpage-project">
+            <div class="project-meta"><span>AI Engineering</span></div>
+            <h3>InkLoom AI</h3>
+            <p>A brand-guideline content review workspace with human review workflows and optional AI-assisted findings. Deterministic rules are the default.</p>
+            <div class="badge-row"><span>React</span><span>FastAPI</span><span>Python</span><span>SQLite</span><span>SQLAlchemy</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/InkLoom-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://inkloom-ai-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>AI Engineering</span></div>
+            <h3>AI Gym Trainer Coach</h3>
+            <p>A real-time fitness assistant that estimates exercise posture, counts repetitions, and provides workout feedback.</p>
+            <div class="badge-row"><span>Python</span><span>MediaPipe</span><span>OpenCV</span><span>Streamlit</span><span>WebRTC</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/AI-REALTIME-GYM-COACH" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://ai-realtime-gym-coach-zdrickujus3sfywzfevbex.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>AI Engineering</span></div>
+            <h3>Employee Attrition Prediction</h3>
+            <p>A machine-learning case study with historical workforce analysis, model explanations, and subgroup fairness review.</p>
+            <div class="badge-row"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>Streamlit</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/Employee-Attrition-Prediction" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="analytics-projects">
+        <div class="project-group-heading"><p class="eyebrow">Additional work</p><h2 id="analytics-projects">Analytics Projects</h2></div>
+        <div class="subpage-project-grid">
+          <article class="subpage-project">
+            <div class="project-meta"><span>Analytics</span></div>
+            <h3>Career Progression &amp; Retention Analytics</h3>
+            <p>An exploratory dashboard for career patterns, promotion gaps, workforce groups, and historical retention trends. It does not predict individual employee attrition.</p>
+            <div class="badge-row"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Plotly</span><span>Streamlit</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/Carrier-Progression-Analysis" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://carrier-progression-analysis.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>Analytics</span></div>
+            <h3>Ferry Operational Analytics</h3>
+            <p>A Streamlit application for ferry ticket activity, historical demand patterns, and short-horizon forecasting.</p>
+            <div class="badge-row"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>Streamlit</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/Ferry-Operational-Analytics" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://ferry-operational-analytics-hxsx5xdgx8ysfxj2tr2q8w.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+          <article class="subpage-project">
+            <div class="project-meta"><span>Analytics</span></div>
+            <h3>RR SupeRR Selector Season 2</h3>
+            <p>A reproducible cricket analytics pipeline for pressure-aware player analysis and competition-context comparisons.</p>
+            <div class="badge-row"><span>Python</span><span>Pandas</span><span>Streamlit</span><span>pytest</span></div>
+            <div class="subpage-project-links"><a href="https://github.com/pravindy021/RR-SupeRR-Selector" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://m5k7hcbucxhyeqbdpyk6cy.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer subpage-footer">
+    <div class="container footer-inner"><a class="brand" href="index.html">PK<span>.</span></a><p>Pravind Kumar · Software Engineering</p><a class="back-top" href="#main-content" aria-label="Back to top">↑</a></div>
+  </footer>
+  <script src="js/subpage.js"></script>
+</body>
+</html>

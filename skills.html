@@ -1,47 +1,61 @@
- <section id="skills">
-
-        <h2>My Skills</h2>
-
-
-        <h3>Programming Languages</h3>
-
-        <ul>
-            <li>C++</li>
-            <li>Python</li>
-            <li>JavaScript</li>
-        </ul>
-
-
-        <h3>Web Development</h3>
-
-        <ul>
-            <li>HTML</li>
-
-            <li>CSS</li>
-
-            <li>JavaScript</li>
-
-            <li>Frontend Development</li>
-
-            <li>Backend Development</li>
-
-        </ul>
-
-
-        <h3>Other Technologies</h3>
-
-        <ul>
-
-            <li>Git</li>
-
-            <li>GitHub</li>
-
-            <li>AI / ML</li>
-
-            <li>Unity</li>
-
-        </ul>
-
-        <hr>
-
-    </section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Focused programming, software engineering, and AI engineering skills of Pravind Kumar.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Skills | Pravind Kumar</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="subpage-header">
+    <nav class="container subpage-header-inner" aria-label="Primary navigation">
+      <a class="brand" href="index.html" aria-label="Pravind Kumar home">PK<span>.</span></a>
+      <div class="subpage-navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html" aria-current="page">Skills</a>
+        <a href="project.html">Projects</a>
+        <a href="academic.html">Academics</a>
+        <a href="contact.html">Contact</a>
+        <a class="button button-small" href="index.html#resume">Resume</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8.5 8.5 0 0 1 8.8 4a8.5 8.5 0 1 0 11.2 11.2Z"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main class="container subpage-main" id="main-content">
+    <div class="subpage-title">
+      <p class="eyebrow">Skills</p>
+      <h1>A focused<br><span>technical foundation.</span></h1>
+      <p>Skills centered on Software Engineering, with AI Engineering as a secondary area of interest.</p>
+    </div>
+    <div class="subpage-content">
+      <section class="subpage-card" aria-labelledby="programming">
+        <h2 id="programming">Programming</h2>
+        <div class="tag-cloud"><span>C++</span><span>Python</span></div>
+      </section>
+      <section class="subpage-card" aria-labelledby="software-engineering">
+        <h2 id="software-engineering">Software Engineering</h2>
+        <div class="tag-cloud"><span>Data Structures and Algorithms</span><span>Problem Solving</span><span>Object-Oriented Programming</span></div>
+      </section>
+      <section class="subpage-card" aria-labelledby="ai-engineering">
+        <h2 id="ai-engineering">AI Engineering</h2>
+        <div class="tag-cloud"><span>Artificial Intelligence</span><span>Machine Learning</span><span>AI Application Development</span></div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer subpage-footer">
+    <div class="container footer-inner"><a class="brand" href="index.html">PK<span>.</span></a><p>Pravind Kumar · Software Engineering</p><a class="back-top" href="#main-content" aria-label="Back to top">↑</a></div>
+  </footer>
+  <script src="js/subpage.js"></script>
+</body>
+</html>

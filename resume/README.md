@@ -1,3 +1,3 @@
-# Resume Placeholder
+# Resume
 
-The actual PDF resume is not currently included in this workspace. Add the verified resume as `resume/Pravind_Kumar_Resume.pdf` and update the download links in `index.html` to use that file.
+The verified resume PDF is not currently included in this workspace. When it is ready, add it as `Pravind_Kumar_Resume.pdf` in this folder and add the download link to the resume section in `index.html`.
